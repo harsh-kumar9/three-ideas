@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "name": "THREE design tokens",
+    "version": "1.0.0",
+    "note": "Working palette; validate contrast in implementation."
+  },
+  "color": {
+    "canvas": "#F4F6F0",
+    "iconField": "#184E47",
+    "surface": "#FFFFFF",
+    "surfaceRaised": "#F9FAF5",
+    "ink": "#151612",
+    "inkMuted": "#62675D",
+    "border": "#D8DED0",
+    "accent": "#246B60",
+    "accentPressed": "#184E47",
+    "accentSoft": "#E3EFE9",
+    "twist": "#B94232",
+    "twistSoft": "#F9E8E1",
+    "success": "#2A734D",
+    "successSoft": "#E3F1E7",
+    "warning": "#925D11",
+    "focusRing": "#2867CF",
+    "scrim": "rgba(21,22,18,0.46)",
+    "night": "#071525",
+    "nightRaised": "#102236",
+    "nightPanel": "#142A3D",
+    "nightBorder": "#314458",
+    "onNight": "#FFF4E6",
+    "onNightMuted": "#B9C5C8",
+    "cream": "#FFF4DE",
+    "coral": "#FF6B5C",
+    "coralPressed": "#E9574D",
+    "coralSoft": "#FFE0D6",
+    "teal": "#27AFA6",
+    "tealSoft": "#DDF3EE"
+  },
+  "typography": {
+    "family": {
+      "sans": "system",
+      "rounded": "system"
+    },
+    "size": {
+      "xs": 12,
+      "sm": 14,
+      "md": 16,
+      "lg": 20,
+      "xl": 28,
+      "xxl": 36
+    },
+    "lineHeight": {
+      "tight": 1.15,
+      "normal": 1.4,
+      "relaxed": 1.6
+    },
+    "weight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "space": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48
+  },
+  "radius": {
+    "sm": 6,
+    "md": 8,
+    "lg": 12,
+    "pill": 999
+  },
+  "shadow": {
+    "card": {
+      "opacity": 0.06,
+      "blur": 14,
+      "offsetY": 6
+    }
+  },
+  "motion": {
+    "fastMs": 140,
+    "normalMs": 240,
+    "slowMs": 420,
+    "springDamping": 18,
+    "springStiffness": 180
+  },
+  "layout": {
+    "maxContentWidth": 560,
+    "screenGutter": 22,
+    "minTouchTarget": 44,
+    "ideaCardMinHeight": 64
+  },
+  "haptics": {
+    "ideaAdded": "selection",
+    "choiceLocked": "medium",
+    "twistRevealed": "rigid",
+    "completed": "success"
+  }
+}

@@ -1,0 +1,5 @@
+allowBuilds:
+  dtrace-provider: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - react-native-reanimated@4.5.0

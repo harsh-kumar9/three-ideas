@@ -1,0 +1,40 @@
+{
+  "buildCommand": "pnpm build:web",
+  "cleanUrls": true,
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/support",
+      "destination": "/support.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/settings.html"
+    },
+    {
+      "source": "/trail",
+      "destination": "/trail/index.html"
+    },
+    {
+      "source": "/play/:challengeId",
+      "destination": "/play/[challengeId].html"
+    },
+    {
+      "source": "/trail/:responseId",
+      "destination": "/trail/[responseId].html"
+    },
+    {
+      "source": "/_sitemap",
+      "destination": "/_sitemap.html"
+    },
+    {
+      "source": "/+not-found",
+      "destination": "/+not-found.html"
+    }
+  ]
+}

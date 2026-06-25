@@ -1,0 +1,5617 @@
+{
+  "schemaVersion": "1.0.0",
+  "product": "THREE",
+  "season": {
+    "id": "season-01-first-moves",
+    "title": "First Moves",
+    "description": "Six weeks of daily practice moving from possibilities to choices and back again.",
+    "challengeCount": 42,
+    "recommendedCadence": "one challenge per local calendar day"
+  },
+  "challenges": [
+    {
+      "id": "s01-01-rain-check",
+      "sequence": 1,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": true,
+      "title": "Rain Check",
+      "hook": "The plan is gone. Keep the feeling.",
+      "domain": "everyday",
+      "pattern": "make",
+      "difficulty": 1,
+      "estimatedSeconds": 95,
+      "constraints": [
+        "2 hours",
+        "small budget",
+        "neither person can host"
+      ],
+      "prompt": {
+        "setup": "You planned to spend time outdoors with a friend, but heavy rain begins just before you meet.",
+        "question": "Think of three clearly different ways to still have a good two hours together."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Avoid three versions of sitting in a café. Change the setting, activity, or purpose.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Try one option built around moving, one around making, or one around discovering."
+        },
+        {
+          "id": "n2",
+          "text": "Could the journey itself become part of the plan?"
+        },
+        {
+          "id": "n3",
+          "text": "What would work in a public place that is not mainly about buying something?"
+        }
+      ],
+      "choicePrompt": "Which plan would you actually choose?",
+      "reasonOptions": [
+        {
+          "id": "fit",
+          "label": "Best fit for both of us"
+        },
+        {
+          "id": "easy",
+          "label": "Easiest to pull off"
+        },
+        {
+          "id": "fun",
+          "label": "Most fun"
+        },
+        {
+          "id": "memorable",
+          "label": "Most memorable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Your friend says they have had a draining day and do not want to make any more decisions."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the plan you would use now.",
+      "reflection": {
+        "prompt": "What mattered most when you reconsidered?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You made three ideas, chose one, and adapted to the person—not just the weather."
+      },
+      "editorial": {
+        "targetMove": "Generate across categories, then revise for another person's energy.",
+        "plausibleRoutes": [
+          "covered exploration",
+          "simple shared making",
+          "quiet public activity",
+          "structured activity requiring few choices"
+        ],
+        "twistPurpose": "Changes the social criterion without invalidating every original option.",
+        "difficultyRationale": "Concrete constraints and familiar setting make this suitable as the first playable tutorial.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-02-the-found-hour",
+      "sequence": 2,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Found Hour",
+      "hook": "An empty hour can become almost anything.",
+      "domain": "everyday",
+      "pattern": "make",
+      "difficulty": 1,
+      "estimatedSeconds": 90,
+      "constraints": [
+        "50 minutes",
+        "15-minute walk from next commitment",
+        "phone battery at 8%"
+      ],
+      "prompt": {
+        "setup": "An appointment ends early. You have 50 unexpected minutes before your next commitment and nothing you have to finish.",
+        "question": "Find three different ways to use the time."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Think beyond three forms of scrolling, shopping, or getting work done.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What could restore you?"
+        },
+        {
+          "id": "n2",
+          "text": "What could make you notice the place around you?"
+        },
+        {
+          "id": "n3",
+          "text": "What could create a small useful result without becoming a task list?"
+        }
+      ],
+      "choicePrompt": "Which use of the hour feels best today?",
+      "reasonOptions": [
+        {
+          "id": "restore",
+          "label": "Most restorative"
+        },
+        {
+          "id": "meaning",
+          "label": "Most meaningful"
+        },
+        {
+          "id": "novel",
+          "label": "Most different from my default"
+        },
+        {
+          "id": "easy",
+          "label": "Lowest friction"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "You notice you are mentally tired. Arriving refreshed now matters more than being productive."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your final plan for the hour.",
+      "reflection": {
+        "prompt": "Did the twist change the option or just the reason for choosing it?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You treated free time as a choice, not a default."
+      },
+      "editorial": {
+        "targetMove": "Separate productive, restorative, exploratory, and connective uses of time.",
+        "plausibleRoutes": [
+          "rest",
+          "observation",
+          "light movement",
+          "small connection",
+          "play",
+          "creative noticing"
+        ],
+        "twistPurpose": "Reweights the goal from output to restoration.",
+        "difficultyRationale": "Still familiar, but asks users to notice hidden criteria behind an everyday decision.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-03-small-win-no-spotlight",
+      "sequence": 3,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Small Win, No Spotlight",
+      "hook": "Celebrate without turning it into a production.",
+      "domain": "social",
+      "pattern": "fit",
+      "difficulty": 1,
+      "estimatedSeconds": 100,
+      "constraints": [
+        "20 minutes together",
+        "no purchases",
+        "ordinary weekday"
+      ],
+      "prompt": {
+        "setup": "A friend has made it through a difficult week and you want to mark the moment when you see them.",
+        "question": "Think of three small ways to celebrate using only what is already around you."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Different approaches might be playful, useful, reflective, or quietly caring.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the celebration be an action rather than an object?"
+        },
+        {
+          "id": "n2",
+          "text": "Could you change an ordinary moment for ten minutes?"
+        },
+        {
+          "id": "n3",
+          "text": "What would make the person feel seen without asking them to perform gratitude?"
+        }
+      ],
+      "choicePrompt": "Which gesture would you choose?",
+      "reasonOptions": [
+        {
+          "id": "personal",
+          "label": "Most personal"
+        },
+        {
+          "id": "light",
+          "label": "Lightest and easiest"
+        },
+        {
+          "id": "joy",
+          "label": "Most joyful"
+        },
+        {
+          "id": "useful",
+          "label": "Most useful"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Your friend dislikes surprises and being the centre of attention."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the gesture you would use now.",
+      "reflection": {
+        "prompt": "What did you protect: joy, comfort, usefulness, or privacy?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You kept the care while changing the form."
+      },
+      "editorial": {
+        "targetMove": "Generate prosocial actions and converge using the recipient's preferences.",
+        "plausibleRoutes": [
+          "private acknowledgement",
+          "shared micro-ritual",
+          "practical relief",
+          "humour",
+          "memory marker"
+        ],
+        "twistPurpose": "Tests whether the user can preserve the intent while removing spectacle.",
+        "difficultyRationale": "Low-stakes social fit with no need for intimate disclosure.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-04-same-street-new-eyes",
+      "sequence": 4,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Same Street, New Eyes",
+      "hook": "Change the experience, not the route.",
+      "domain": "everyday",
+      "pattern": "reframe",
+      "difficulty": 1,
+      "estimatedSeconds": 90,
+      "constraints": [
+        "same 15-minute route",
+        "no phone",
+        "no detours"
+      ],
+      "prompt": {
+        "setup": "You walk the same short route several times a week and barely notice it anymore.",
+        "question": "Find three different ways to make the next walk feel new without changing the route."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Change what you attend to, what rule you follow, or what you do—not the street.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Choose one kind of detail you normally ignore."
+        },
+        {
+          "id": "n2",
+          "text": "Turn the walk into a tiny search or experiment."
+        },
+        {
+          "id": "n3",
+          "text": "Borrow the perspective of a visitor, child, architect, or sound designer."
+        }
+      ],
+      "choicePrompt": "Which approach would you try first?",
+      "reasonOptions": [
+        {
+          "id": "notice",
+          "label": "Most likely to make me notice"
+        },
+        {
+          "id": "play",
+          "label": "Most playful"
+        },
+        {
+          "id": "calm",
+          "label": "Most calming"
+        },
+        {
+          "id": "repeat",
+          "label": "Easiest to repeat"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Someone joins you who walks slowly and prefers not to talk much."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the version of the walk you would do together.",
+      "reflection": {
+        "prompt": "What changed: pace, attention, rule, or purpose?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You reopened a familiar experience by changing the frame."
+      },
+      "editorial": {
+        "targetMove": "Reframe a routine through attention and constraints rather than novelty consumption.",
+        "plausibleRoutes": [
+          "sensory scan",
+          "pattern hunt",
+          "micro-history",
+          "quiet shared noticing",
+          "movement rule"
+        ],
+        "twistPurpose": "Adds a companion whose pace and social preference affect the best framing.",
+        "difficultyRationale": "Simple but less solution-like; introduces reframing gently.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-05-the-queue-without-a-screen",
+      "sequence": 5,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Queue Without a Screen",
+      "hook": "Twenty-five minutes. Nowhere to go.",
+      "domain": "everyday",
+      "pattern": "make",
+      "difficulty": 1,
+      "estimatedSeconds": 85,
+      "constraints": [
+        "25-minute wait",
+        "cannot leave",
+        "phone unavailable"
+      ],
+      "prompt": {
+        "setup": "You are waiting to be called for an appointment. Your phone is dead and there is nothing provided to read.",
+        "question": "Think of three different ways to use the wait without needing an object."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Try different mental or physical modes rather than three kinds of planning.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What could you observe?"
+        },
+        {
+          "id": "n2",
+          "text": "What could you remember, invent, rehearse, or notice?"
+        },
+        {
+          "id": "n3",
+          "text": "What could involve your body without disturbing other people?"
+        }
+      ],
+      "choicePrompt": "Which would you actually do?",
+      "reasonOptions": [
+        {
+          "id": "calm",
+          "label": "Most calming"
+        },
+        {
+          "id": "interesting",
+          "label": "Most interesting"
+        },
+        {
+          "id": "useful",
+          "label": "Most useful"
+        },
+        {
+          "id": "easy",
+          "label": "Easiest to begin"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Your name could be called at any moment, so you need to remain alert to the room."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your final way of using the wait.",
+      "reflection": {
+        "prompt": "Did you narrow because of attention, comfort, or usefulness?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You found options inside a situation that first looked empty."
+      },
+      "editorial": {
+        "targetMove": "Generate non-device options and select under an attentional constraint.",
+        "plausibleRoutes": [
+          "observation",
+          "memory",
+          "imagination",
+          "breathing or movement",
+          "mental rehearsal"
+        ],
+        "twistPurpose": "Eliminates immersive options and tests adaptation without adding stress.",
+        "difficultyRationale": "Very accessible; a good early lesson in breaking an automatic phone default.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-06-the-awkward-corner",
+      "sequence": 6,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Awkward Corner",
+      "hook": "A useless corner is a tiny design brief.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 1,
+      "estimatedSeconds": 110,
+      "constraints": [
+        "small shared room",
+        "use only existing items",
+        "no permanent changes"
+      ],
+      "prompt": {
+        "setup": "A small corner of a shared room is always empty because it is too narrow for normal furniture.",
+        "question": "Invent three different temporary uses for it."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Think in terms of moments or activities, not just storage.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could it become useful for five minutes at a time?"
+        },
+        {
+          "id": "n2",
+          "text": "Could light, sound, posture, or a movable object define the use?"
+        },
+        {
+          "id": "n3",
+          "text": "What need exists precisely because the room is shared?"
+        }
+      ],
+      "choicePrompt": "Which use would add the most value?",
+      "reasonOptions": [
+        {
+          "id": "useful",
+          "label": "Most useful"
+        },
+        {
+          "id": "delight",
+          "label": "Most delightful"
+        },
+        {
+          "id": "realistic",
+          "label": "Most realistic"
+        },
+        {
+          "id": "shared",
+          "label": "Best for a shared room"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Nothing can be left in the corner when the room closes each night."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the temporary use you would keep.",
+      "reflection": {
+        "prompt": "Did the limit make you discard, refine, or combine?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You designed a use around a constraint instead of fighting it."
+      },
+      "editorial": {
+        "targetMove": "Move from object fixation to activity and temporary-use thinking.",
+        "plausibleRoutes": [
+          "micro-retreat",
+          "temporary display",
+          "stretch or reset spot",
+          "shared cue",
+          "rotating use"
+        ],
+        "twistPurpose": "Forces the solution to be ritual- or activity-based rather than installation-based.",
+        "difficultyRationale": "Adds modest spatial abstraction while remaining easy to picture.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-07-a-better-break",
+      "sequence": 7,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "A Better Break",
+      "hook": "Make twenty minutes feel like a real break.",
+      "domain": "everyday",
+      "pattern": "fit",
+      "difficulty": 1,
+      "estimatedSeconds": 95,
+      "constraints": [
+        "20 minutes",
+        "stay within a five-minute walk",
+        "ordinary work or study day"
+      ],
+      "prompt": {
+        "setup": "You have a short break between demanding tasks and want it to feel genuinely separate from the work around it.",
+        "question": "Think of three different break formats."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Change the pace, setting, social level, or kind of attention.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What is the opposite of the task you just did?"
+        },
+        {
+          "id": "n2",
+          "text": "Could the break have a tiny beginning and ending ritual?"
+        },
+        {
+          "id": "n3",
+          "text": "What would restore you without creating another obligation?"
+        }
+      ],
+      "choicePrompt": "Which break would you choose today?",
+      "reasonOptions": [
+        {
+          "id": "restore",
+          "label": "Most restorative"
+        },
+        {
+          "id": "separate",
+          "label": "Best mental reset"
+        },
+        {
+          "id": "easy",
+          "label": "Lowest friction"
+        },
+        {
+          "id": "enjoy",
+          "label": "Most enjoyable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "A colleague unexpectedly asks to join and clearly wants to talk."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the break you would take now.",
+      "reflection": {
+        "prompt": "Did you adapt the activity, boundary, or social expectation?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You protected the purpose of the break while adjusting its form."
+      },
+      "editorial": {
+        "targetMove": "Generate modes of recovery and regulate them around a social request.",
+        "plausibleRoutes": [
+          "quiet sensory reset",
+          "brief movement",
+          "small pleasure",
+          "light connection",
+          "change of setting"
+        ],
+        "twistPurpose": "Creates a trade-off between restoration and connection without a morally correct response.",
+        "difficultyRationale": "Concludes the easiest set with a realistic competing need.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-08-surprise-me-specifically",
+      "sequence": 8,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Surprise Me, Specifically",
+      "hook": "A good surprise still has to fit the person.",
+      "domain": "social",
+      "pattern": "fit",
+      "difficulty": 1,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "90 minutes",
+        "small budget",
+        "friend likes learning and dislikes crowds"
+      ],
+      "prompt": {
+        "setup": "A friend asks you to choose what you do together. They are tired, curious, and happy to be surprised.",
+        "question": "Sketch three different plans that fit them."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Use the person's energy and preferences, not just your own favourites.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "One option could involve discovering something; another could involve making something."
+        },
+        {
+          "id": "n2",
+          "text": "What feels novel without being demanding?"
+        },
+        {
+          "id": "n3",
+          "text": "Could one option contain a built-in quiet pause?"
+        }
+      ],
+      "choicePrompt": "Which plan fits this friend best?",
+      "reasonOptions": [
+        {
+          "id": "person",
+          "label": "Best fit for the person"
+        },
+        {
+          "id": "energy",
+          "label": "Best fit for their energy"
+        },
+        {
+          "id": "novel",
+          "label": "Most pleasantly surprising"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest to arrange"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "They need to take a 15-minute work call halfway through."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the plan you would now use.",
+      "reflection": {
+        "prompt": "What did the interruption change?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You chose for a real person, then made the plan resilient."
+      },
+      "editorial": {
+        "targetMove": "Integrate multiple audience criteria and design for interruption.",
+        "plausibleRoutes": [
+          "self-guided discovery",
+          "small creative activity",
+          "quiet venue",
+          "modular plan",
+          "low-crowd exploration"
+        ],
+        "twistPurpose": "Tests modularity: the best plan can pause or split cleanly.",
+        "difficultyRationale": "More criteria than earlier prompts, but all are concrete.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-09-the-quiet-arrival",
+      "sequence": 9,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Quiet Arrival",
+      "hook": "Welcome someone without putting them on display.",
+      "domain": "social",
+      "pattern": "fit",
+      "difficulty": 1,
+      "estimatedSeconds": 100,
+      "constraints": [
+        "recurring group",
+        "new person knows nobody",
+        "no formal host"
+      ],
+      "prompt": {
+        "setup": "A new person arrives at a casual group that already has its own rhythms and inside references.",
+        "question": "Think of three small ways to make their first ten minutes easier."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Different ideas can change the space, the conversation, or who connects with whom.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What information would reduce uncertainty?"
+        },
+        {
+          "id": "n2",
+          "text": "Could one person create a bridge instead of the whole group stopping?"
+        },
+        {
+          "id": "n3",
+          "text": "What can make participation optional rather than demanded?"
+        }
+      ],
+      "choicePrompt": "Which welcome move would you use first?",
+      "reasonOptions": [
+        {
+          "id": "comfort",
+          "label": "Most comfortable"
+        },
+        {
+          "id": "belong",
+          "label": "Best for belonging"
+        },
+        {
+          "id": "natural",
+          "label": "Most natural"
+        },
+        {
+          "id": "easy",
+          "label": "Easiest for the group"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The newcomer says quietly that they do not want a public introduction."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the welcome move you would use now.",
+      "reflection": {
+        "prompt": "What did you change to preserve the person's control?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You made room for someone without making them perform."
+      },
+      "editorial": {
+        "targetMove": "Generate low-pressure inclusion strategies and select for autonomy.",
+        "plausibleRoutes": [
+          "private orientation",
+          "one-to-one bridge",
+          "clear optional task",
+          "environmental cue",
+          "small shared purpose"
+        ],
+        "twistPurpose": "Removes the most obvious public-introduction response and rewards subtler routes.",
+        "difficultyRationale": "Socially useful but avoids claiming one ideal interpersonal style.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-10-birthday-without-a-production",
+      "sequence": 10,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Birthday Without a Production",
+      "hook": "Make thirty remote minutes feel intentional.",
+      "domain": "social",
+      "pattern": "make",
+      "difficulty": 1,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "four friends",
+        "remote",
+        "30 minutes",
+        "no gifts"
+      ],
+      "prompt": {
+        "setup": "Four friends can only meet online for a birthday. You want the time to feel different from a normal video call.",
+        "question": "Invent three distinct formats for the call."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Change what people do together, not just the background or decorations.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the call create something small?"
+        },
+        {
+          "id": "n2",
+          "text": "Could everyone bring one tiny ingredient, object, or question?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the format have a beginning, middle, and ending?"
+        }
+      ],
+      "choicePrompt": "Which format would feel most special?",
+      "reasonOptions": [
+        {
+          "id": "personal",
+          "label": "Most personal"
+        },
+        {
+          "id": "play",
+          "label": "Most playful"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "memory",
+          "label": "Most memorable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The birthday person dislikes speeches and does not want everyone taking turns praising them."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final format for the call.",
+      "reflection": {
+        "prompt": "What did you keep from the idea after removing the spotlight?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You separated celebration from ceremony."
+      },
+      "editorial": {
+        "targetMove": "Generate event formats and preserve meaning under a preference constraint.",
+        "plausibleRoutes": [
+          "shared making",
+          "simultaneous activity",
+          "light game",
+          "future plan",
+          "collective story without tribute speeches"
+        ],
+        "twistPurpose": "Blocks a common format while leaving many playful alternatives.",
+        "difficultyRationale": "Requires event-format thinking but remains low-stakes and concrete.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-11-the-reader-who-never-starts",
+      "sequence": 11,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Reader Who Never Starts",
+      "hook": "Solve the doorway, not the whole habit.",
+      "domain": "everyday",
+      "pattern": "reframe",
+      "difficulty": 1,
+      "estimatedSeconds": 100,
+      "constraints": [
+        "wants to read more",
+        "often stops after a few pages",
+        "do not recommend a specific title"
+      ],
+      "prompt": {
+        "setup": "A friend says they miss reading but cannot seem to restart. They have already collected plenty of books.",
+        "question": "Think of three different ways to make starting easier."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Focus on the moment, environment, format, or expectation—not motivation slogans.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the goal become smaller or stranger?"
+        },
+        {
+          "id": "n2",
+          "text": "Could reading attach to a place or cue that already exists?"
+        },
+        {
+          "id": "n3",
+          "text": "Could they change format without abandoning the underlying wish?"
+        }
+      ],
+      "choicePrompt": "Which approach seems most likely to work?",
+      "reasonOptions": [
+        {
+          "id": "friction",
+          "label": "Removes the most friction"
+        },
+        {
+          "id": "enjoy",
+          "label": "Makes reading enjoyable"
+        },
+        {
+          "id": "repeat",
+          "label": "Most repeatable"
+        },
+        {
+          "id": "gentle",
+          "label": "Least pressuring"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Their free time comes only in unpredictable ten-minute pockets."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the approach you would suggest now.",
+      "reflection": {
+        "prompt": "Did you solve for duration, access, expectation, or format?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You reframed a vague habit into a specific starting condition."
+      },
+      "editorial": {
+        "targetMove": "Move from generic aspiration to multiple behavioural entry points.",
+        "plausibleRoutes": [
+          "micro-session",
+          "visible cue",
+          "alternate format",
+          "permission to sample",
+          "social or place-based ritual"
+        ],
+        "twistPurpose": "Eliminates approaches requiring a fixed long block of time.",
+        "difficultyRationale": "Helpful everyday problem with enough openness for three routes.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-12-the-group-chat-with-no-pulse",
+      "sequence": 12,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Group Chat With No Pulse",
+      "hook": "Restart a connection without adding guilt.",
+      "domain": "social",
+      "pattern": "fit",
+      "difficulty": 1,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "friends know one another well",
+        "chat quiet for one month",
+        "keep it low pressure"
+      ],
+      "prompt": {
+        "setup": "A small friend-group chat has gone quiet. You miss the connection but do not want to call anyone out for disappearing.",
+        "question": "Think of three different ways to restart it."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Different routes could invite a tiny response, create a shared moment, or move beyond the chat.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What can be answered in three seconds?"
+        },
+        {
+          "id": "n2",
+          "text": "Could you offer something without asking a question?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the action happen outside the chat but begin there?"
+        }
+      ],
+      "choicePrompt": "Which restart would you actually send or do?",
+      "reasonOptions": [
+        {
+          "id": "easy",
+          "label": "Easiest to respond to"
+        },
+        {
+          "id": "warm",
+          "label": "Warmest"
+        },
+        {
+          "id": "fun",
+          "label": "Most fun"
+        },
+        {
+          "id": "natural",
+          "label": "Most natural for us"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "One friend privately tells you they are overwhelmed and cannot keep up with group messages right now."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the low-pressure action you would use now.",
+      "reflection": {
+        "prompt": "How did you reduce obligation?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You invited connection without turning silence into a debt."
+      },
+      "editorial": {
+        "targetMove": "Generate reconnection moves and evaluate their social pressure.",
+        "plausibleRoutes": [
+          "one-tap prompt",
+          "small share",
+          "direct low-pressure check-in",
+          "future micro-plan",
+          "asynchronous ritual"
+        ],
+        "twistPurpose": "Makes volume and response burden important criteria.",
+        "difficultyRationale": "Requires care in wording; app should never imply the user must contact someone.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-13-three-energies-one-evening",
+      "sequence": 13,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Three Energies, One Evening",
+      "hook": "One plan can hold more than one mood.",
+      "domain": "social",
+      "pattern": "combine",
+      "difficulty": 1,
+      "estimatedSeconds": 110,
+      "constraints": [
+        "three people",
+        "2 hours",
+        "one wants to go out",
+        "one wants quiet"
+      ],
+      "prompt": {
+        "setup": "Three people are trying to make a plan. One wants to leave the house, one wants a calm evening, and one is flexible.",
+        "question": "Shape three ways the evening could work for everyone."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Try sequencing, optional branches, or a setting that supports different energy levels.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the plan have two short chapters?"
+        },
+        {
+          "id": "n2",
+          "text": "Could people participate at different intensities?"
+        },
+        {
+          "id": "n3",
+          "text": "What setting allows both movement and rest?"
+        }
+      ],
+      "choicePrompt": "Which plan balances the group best?",
+      "reasonOptions": [
+        {
+          "id": "fair",
+          "label": "Fairest balance"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "energy",
+          "label": "Best energy fit"
+        },
+        {
+          "id": "fun",
+          "label": "Most fun together"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The person who wants to go out will arrive 45 minutes late."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the plan you would use now.",
+      "reflection": {
+        "prompt": "Did you change the sequence, the setting, or who joins which part?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You treated compromise as design, not simple averaging."
+      },
+      "editorial": {
+        "targetMove": "Generate integrative options and revise sequence around availability.",
+        "plausibleRoutes": [
+          "two-stage plan",
+          "modular participation",
+          "nearby hybrid setting",
+          "parallel start then join",
+          "choice within one setting"
+        ],
+        "twistPurpose": "Favors modular or sequenced solutions without forcing one answer.",
+        "difficultyRationale": "Introduces combination as a natural strategy.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-14-the-low-pressure-invite",
+      "sequence": 14,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Low-Pressure Invite",
+      "hook": "An invitation can leave the door open.",
+      "domain": "expression",
+      "pattern": "fit",
+      "difficulty": 1,
+      "estimatedSeconds": 100,
+      "constraints": [
+        "small casual event",
+        "acquaintance rather than close friend",
+        "one short message"
+      ],
+      "prompt": {
+        "setup": "You would like to invite an acquaintance to a small event without making them feel obligated.",
+        "question": "Draft three meaningfully different invitation approaches in one short sentence each."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Change the tone or structure—not just a few words.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "One version can be direct, one can offer context, and one can make declining especially easy."
+        },
+        {
+          "id": "n2",
+          "text": "What information would reduce uncertainty?"
+        },
+        {
+          "id": "n3",
+          "text": "How can warmth and freedom coexist?"
+        }
+      ],
+      "choicePrompt": "Which message would you send?",
+      "reasonOptions": [
+        {
+          "id": "clear",
+          "label": "Clearest"
+        },
+        {
+          "id": "warm",
+          "label": "Warmest"
+        },
+        {
+          "id": "free",
+          "label": "Least pressuring"
+        },
+        {
+          "id": "natural",
+          "label": "Most like me"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "They have declined your last two invitations because they were busy."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final invitation, or choose not to send one.",
+      "reflection": {
+        "prompt": "What did you prioritize: clarity, warmth, timing, or freedom to decline?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You explored tone before committing to a message."
+      },
+      "editorial": {
+        "targetMove": "Generate communication strategies and converge using autonomy and relationship context.",
+        "plausibleRoutes": [
+          "direct with easy out",
+          "context-first",
+          "future-open invitation",
+          "specific low-stakes option",
+          "choose not to send"
+        ],
+        "twistPurpose": "Adds history that may make restraint or a future-open message preferable.",
+        "difficultyRationale": "Open expression task; include 'choose not to send' to avoid nudging unwanted contact.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-15-dinner-without-a-table",
+      "sequence": 15,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Dinner Without a Table",
+      "hook": "Turn a constraint into the format.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 2,
+      "estimatedSeconds": 115,
+      "constraints": [
+        "four people",
+        "25 minutes to prepare",
+        "no dining table",
+        "basic groceries only"
+      ],
+      "prompt": {
+        "setup": "Four people are coming over for a simple snack-like dinner. There is no table and little time, but you still want it to feel intentional.",
+        "question": "Invent three different formats for serving and eating—not three recipes."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Think about movement, sequence, shared assembly, or where people gather.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could each person build or choose something?"
+        },
+        {
+          "id": "n2",
+          "text": "Could the meal unfold in small rounds?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the lack of a table become part of the experience rather than a defect?"
+        }
+      ],
+      "choicePrompt": "Which format would you choose?",
+      "reasonOptions": [
+        {
+          "id": "easy",
+          "label": "Easiest"
+        },
+        {
+          "id": "social",
+          "label": "Most social"
+        },
+        {
+          "id": "special",
+          "label": "Feels most intentional"
+        },
+        {
+          "id": "flex",
+          "label": "Most flexible"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "One person will arrive 40 minutes after everyone else."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final dinner format.",
+      "reflection": {
+        "prompt": "Did you change serving, timing, or participation?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You designed the experience around the constraint."
+      },
+      "editorial": {
+        "targetMove": "Generate event formats, then make one resilient to staggered arrival.",
+        "plausibleRoutes": [
+          "assembly station",
+          "small rounds",
+          "portable plates",
+          "two-part meal",
+          "shared tasting"
+        ],
+        "twistPurpose": "Rewards formats that preserve quality for a late arrival.",
+        "difficultyRationale": "Moderate difficulty because the task is about format rather than familiar menu ideas.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-16-the-vanishing-pens",
+      "sequence": 16,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Vanishing Pens",
+      "hook": "Three explanations before one conclusion.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 100,
+      "constraints": [
+        "shared front desk",
+        "pens disappear by afternoon",
+        "new supply added weekly"
+      ],
+      "prompt": {
+        "setup": "Pens at a shared front desk reliably disappear by the end of each day.",
+        "question": "Offer three explanations from different categories—not three versions of 'someone takes them.'"
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Try a person, process, environment, or object-design explanation.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the pens be moving as part of normal work?"
+        },
+        {
+          "id": "n2",
+          "text": "Could the way they are stored or noticed matter?"
+        },
+        {
+          "id": "n3",
+          "text": "What explanation does not require anyone behaving badly?"
+        }
+      ],
+      "choicePrompt": "Which explanation seems most likely so far?",
+      "reasonOptions": [
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "pattern",
+          "label": "Best fits the pattern"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to test"
+        },
+        {
+          "id": "surprise",
+          "label": "Most overlooked"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Every Monday morning, several of the missing pens reappear in meeting rooms."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your best explanation now.",
+      "reflection": {
+        "prompt": "What did the new clue rule in or rule out?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You delayed closure, then updated from evidence."
+      },
+      "editorial": {
+        "targetMove": "Generate cross-category hypotheses and revise with a discriminating clue.",
+        "plausibleRoutes": [
+          "meeting-room migration",
+          "cleaning or reset process",
+          "pen container portability",
+          "people borrowing for forms",
+          "supply distribution"
+        ],
+        "twistPurpose": "Makes ordinary movement more plausible than theft or loss.",
+        "difficultyRationale": "First hypothesis challenge uses an easy, benign pattern.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-17-pocket-festival",
+      "sequence": 17,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Pocket Festival",
+      "hook": "Build a tiny occasion out of almost nothing.",
+      "domain": "expression",
+      "pattern": "make",
+      "difficulty": 2,
+      "estimatedSeconds": 110,
+      "constraints": [
+        "15 minutes",
+        "two people",
+        "ordinary objects",
+        "no purchases"
+      ],
+      "prompt": {
+        "setup": "Invent a fifteen-minute 'festival' for two people at home using only ordinary objects already nearby.",
+        "question": "Create three different festival concepts."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Give each one a simple rule, ritual, or shared action.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What could be ceremonially judged, traded, transformed, or displayed?"
+        },
+        {
+          "id": "n2",
+          "text": "Could an ordinary object become the festival's symbol?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the ending leave a tiny artifact or memory?"
+        }
+      ],
+      "choicePrompt": "Which festival would you actually run?",
+      "reasonOptions": [
+        {
+          "id": "fun",
+          "label": "Most fun"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "odd",
+          "label": "Most delightfully odd"
+        },
+        {
+          "id": "memory",
+          "label": "Most memorable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "You cannot use music, television, or phones."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Name and describe the final festival in one short line.",
+      "reflection": {
+        "prompt": "What part of the original idea survived the constraint?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You made novelty from rules and attention, not resources."
+      },
+      "editorial": {
+        "targetMove": "Generate playful micro-formats and refine them under media constraints.",
+        "plausibleRoutes": [
+          "object ceremony",
+          "mini competition",
+          "shared making",
+          "taste or texture",
+          "story ritual"
+        ],
+        "twistPurpose": "Removes common entertainment defaults and pushes into embodied play.",
+        "difficultyRationale": "More imaginative but bounded by duration, participants, and household materials.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-18-the-empty-bench",
+      "sequence": 18,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Empty Bench",
+      "hook": "A clean bench can still invite nobody.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "busy park",
+        "bench is clean",
+        "nearby low wall is crowded"
+      ],
+      "prompt": {
+        "setup": "A clean bench in a busy park is almost always empty, while people sit on a low wall a few metres away.",
+        "question": "List three different explanations."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider orientation, comfort, social meaning, timing, and movement through the space.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What does the bench face?"
+        },
+        {
+          "id": "n2",
+          "text": "How might sitting there make a person feel visible or trapped?"
+        },
+        {
+          "id": "n3",
+          "text": "What changes between morning and noon?"
+        }
+      ],
+      "choicePrompt": "Which explanation would you investigate first?",
+      "reasonOptions": [
+        {
+          "id": "likely",
+          "label": "Most likely"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to test"
+        },
+        {
+          "id": "design",
+          "label": "Most design-relevant"
+        },
+        {
+          "id": "hidden",
+          "label": "Most easily missed"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "At noon the bench is in full sun and faces directly into the busiest walking path; the wall is shaded and faces the trees."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your best explanation or combined explanation now.",
+      "reflection": {
+        "prompt": "Did one clue dominate, or did several factors combine?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You moved from a single cause to a richer fit between people and place."
+      },
+      "editorial": {
+        "targetMove": "Generate environmental and social hypotheses, then integrate multiple clues.",
+        "plausibleRoutes": [
+          "heat",
+          "orientation",
+          "personal space",
+          "view",
+          "ease of leaving",
+          "seat comfort"
+        ],
+        "twistPurpose": "Supports a multi-causal explanation rather than a single gotcha.",
+        "difficultyRationale": "Adds interacting evidence and invites combination.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-19-the-invisible-menu",
+      "sequence": 19,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Invisible Menu",
+      "hook": "Help people choose without giving them more choices.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 2,
+      "estimatedSeconds": 115,
+      "constraints": [
+        "same menu",
+        "same staff",
+        "no digital screen",
+        "busy queue"
+      ],
+      "prompt": {
+        "setup": "A small café has a short menu, yet new customers freeze at the counter and hold up the line.",
+        "question": "Design three different ways to help people decide without changing the menu items."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Change how choices are framed, ordered, sampled, or discussed.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the menu begin with a question rather than a list?"
+        },
+        {
+          "id": "n2",
+          "text": "Could choices be grouped by a feeling or situation?"
+        },
+        {
+          "id": "n3",
+          "text": "What can customers understand before reaching the counter?"
+        }
+      ],
+      "choicePrompt": "Which idea would help most?",
+      "reasonOptions": [
+        {
+          "id": "speed",
+          "label": "Fastest decisions"
+        },
+        {
+          "id": "comfort",
+          "label": "Most comfortable"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest to implement"
+        },
+        {
+          "id": "fit",
+          "label": "Best recommendations"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The owner says the solution must shorten the average wait, not merely make waiting nicer."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final choice aid.",
+      "reflection": {
+        "prompt": "Which criterion became non-negotiable?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You narrowed an open design space with a measurable purpose."
+      },
+      "editorial": {
+        "targetMove": "Generate framing interventions and converge on decision efficiency.",
+        "plausibleRoutes": [
+          "need-state grouping",
+          "default idea",
+          "visual hierarchy",
+          "pre-counter cue",
+          "two-question guide"
+        ],
+        "twistPurpose": "Separates genuine decision support from entertainment or décor.",
+        "difficultyRationale": "Introduces a concrete success criterion while preserving multiple valid solutions.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-20-late-on-tuesdays",
+      "sequence": 20,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Late on Tuesdays",
+      "hook": "A weekly pattern is a clue, not an answer.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "same building",
+        "same delivery service",
+        "delays happen only Tuesday"
+      ],
+      "prompt": {
+        "setup": "Deliveries to one building arrive late almost every Tuesday but are usually on time the rest of the week.",
+        "question": "Name three explanations from different parts of the system."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Look beyond the driver: route, building, recipient, schedule, or handoff.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What else happens weekly?"
+        },
+        {
+          "id": "n2",
+          "text": "Where could waiting occur even if travel time is unchanged?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the package be on time outside but late inside?"
+        }
+      ],
+      "choicePrompt": "Which explanation would you check first?",
+      "reasonOptions": [
+        {
+          "id": "pattern",
+          "label": "Best fits Tuesday"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to verify"
+        },
+        {
+          "id": "impact",
+          "label": "Most likely to cause delay"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Drivers report the route is unchanged. The building reserves its only service elevator for maintenance every Tuesday from 11 to 1."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your best explanation now.",
+      "reflection": {
+        "prompt": "What system boundary did the clue make you widen?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You searched beyond the most visible actor."
+      },
+      "editorial": {
+        "targetMove": "Generate system-level hypotheses and update from process evidence.",
+        "plausibleRoutes": [
+          "route traffic",
+          "building access",
+          "staff schedule",
+          "recipient availability",
+          "batching"
+        ],
+        "twistPurpose": "Redirects attention from transport to the receiving environment.",
+        "difficultyRationale": "Clear evidence makes the convergent step more objective.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-21-museum-of-right-now",
+      "sequence": 21,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Museum of Right Now",
+      "hook": "What ordinary object explains this moment in history?",
+      "domain": "expression",
+      "pattern": "choose",
+      "difficulty": 2,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "ordinary object",
+        "fits in one hand",
+        "represents everyday life now"
+      ],
+      "prompt": {
+        "setup": "A museum one hundred years in the future asks for one ordinary object that captures something important about everyday life today.",
+        "question": "Nominate three different objects and what each would reveal."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Choose objects that represent different parts of life, not three versions of the same technology.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Consider an object tied to time, trust, convenience, identity, work, or connection."
+        },
+        {
+          "id": "n2",
+          "text": "What object is so normal now that people barely notice it?"
+        },
+        {
+          "id": "n3",
+          "text": "Could a non-digital object tell a sharper story than a device?"
+        }
+      ],
+      "choicePrompt": "Which object belongs in the museum?",
+      "reasonOptions": [
+        {
+          "id": "insight",
+          "label": "Reveals the most"
+        },
+        {
+          "id": "ordinary",
+          "label": "Most ordinary-but-important"
+        },
+        {
+          "id": "story",
+          "label": "Best story"
+        },
+        {
+          "id": "future",
+          "label": "Most useful to future visitors"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Its label must make sense without using a company, app, or brand name."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the chosen object and a one-sentence label.",
+      "reflection": {
+        "prompt": "Did removing brand names sharpen or weaken your choice?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You turned the familiar into evidence."
+      },
+      "editorial": {
+        "targetMove": "Generate symbolic interpretations, select for explanatory value, and refine language.",
+        "plausibleRoutes": [
+          "access object",
+          "delivery or packaging object",
+          "work object",
+          "health or convenience object",
+          "analogue object"
+        ],
+        "twistPurpose": "Forces the concept to stand on its own rather than borrowing brand meaning.",
+        "difficultyRationale": "Requires abstraction and selection, making it a meaningful step up.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-22-the-cold-mug",
+      "sequence": 22,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Cold Mug",
+      "hook": "Fix the routine without adding a gadget.",
+      "domain": "everyday",
+      "pattern": "reframe",
+      "difficulty": 2,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "drink gets cold",
+        "person moves between tasks",
+        "no new device"
+      ],
+      "prompt": {
+        "setup": "Someone makes tea, carries it from task to task, and repeatedly forgets it until it is cold.",
+        "question": "Find three different ways to change the routine."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider timing, location, portion, cue, or the role the drink plays.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the drink stay still while the person moves?"
+        },
+        {
+          "id": "n2",
+          "text": "Could making it happen later solve more than remembering it?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the amount or vessel already available change the problem?"
+        }
+      ],
+      "choicePrompt": "Which change seems most realistic?",
+      "reasonOptions": [
+        {
+          "id": "friction",
+          "label": "Lowest friction"
+        },
+        {
+          "id": "reliable",
+          "label": "Most reliable"
+        },
+        {
+          "id": "pleasant",
+          "label": "Most pleasant"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "They already ignore alarms and reminders, and new reminders would annoy them."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the routine you would try.",
+      "reflection": {
+        "prompt": "Did you remove remembering, relocate it, or make forgetting harmless?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You solved around behaviour instead of demanding more willpower."
+      },
+      "editorial": {
+        "targetMove": "Reframe a memory problem into environment, timing, or consequence design.",
+        "plausibleRoutes": [
+          "fixed drinking place",
+          "smaller batches",
+          "delay brewing",
+          "task-linked ritual",
+          "accept a cold-drink variant"
+        ],
+        "twistPurpose": "Eliminates the most obvious notification-based fix.",
+        "difficultyRationale": "Helpful and relatable; demands category movement rather than wild originality.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-23-meeting-without-a-microphone",
+      "sequence": 23,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Meeting Without a Microphone",
+      "hook": "Change the structure, not the personalities.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 2,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "six participants",
+        "20 minutes",
+        "two people dominate",
+        "no pre-work"
+      ],
+      "prompt": {
+        "setup": "A short recurring meeting produces decent ideas, but the same two people do nearly all the talking.",
+        "question": "Invent three meeting structures that create more balanced participation."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Avoid solutions that depend on telling the quieter people to 'speak up.'",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Change the order in which ideas enter the room."
+        },
+        {
+          "id": "n2",
+          "text": "Could people contribute simultaneously rather than sequentially?"
+        },
+        {
+          "id": "n3",
+          "text": "What can happen in the first three minutes that changes the rest?"
+        }
+      ],
+      "choicePrompt": "Which structure would you test first?",
+      "reasonOptions": [
+        {
+          "id": "balance",
+          "label": "Most balanced"
+        },
+        {
+          "id": "time",
+          "label": "Best use of time"
+        },
+        {
+          "id": "natural",
+          "label": "Least awkward"
+        },
+        {
+          "id": "ideas",
+          "label": "Best for ideas"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "One participant joins by audio only and cannot see anything written in the room."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final meeting structure.",
+      "reflection": {
+        "prompt": "Did you redesign the input, order, or decision step?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You treated participation as a system property."
+      },
+      "editorial": {
+        "targetMove": "Generate structural interventions and adapt for mixed access modes.",
+        "plausibleRoutes": [
+          "silent start with spoken relay",
+          "round with pass option",
+          "paired generation",
+          "timed roles",
+          "anonymous verbal collection"
+        ],
+        "twistPurpose": "Makes visual-only methods insufficient and rewards multimodal inclusion.",
+        "difficultyRationale": "Requires systems thinking but has a clear everyday context.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-24-wilted-at-noon",
+      "sequence": 24,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Wilted at Noon",
+      "hook": "The timing of a problem can explain the problem.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "plant looks fine each morning",
+        "soil stays damp",
+        "leaves droop by noon"
+      ],
+      "prompt": {
+        "setup": "An office plant looks healthy each morning but droops by lunchtime even though its soil remains damp.",
+        "question": "List three different explanations."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Think about heat, light, airflow, roots, watering, and the daily schedule around it.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What changes during the morning?"
+        },
+        {
+          "id": "n2",
+          "text": "Could too much of something look like too little?"
+        },
+        {
+          "id": "n3",
+          "text": "What nearby system turns on after people arrive?"
+        }
+      ],
+      "choicePrompt": "Which explanation seems strongest?",
+      "reasonOptions": [
+        {
+          "id": "timing",
+          "label": "Best fits the timing"
+        },
+        {
+          "id": "likely",
+          "label": "Most likely"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to test"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The plant was moved beside a glass wall last week, and a warm air vent switches on mid-morning."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your best explanation and the first simple test.",
+      "reflection": {
+        "prompt": "Did you select one cause or an interaction?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You used timing to narrow a wide set of causes."
+      },
+      "editorial": {
+        "targetMove": "Generate biological and environmental hypotheses, then converge on a testable account.",
+        "plausibleRoutes": [
+          "heat stress",
+          "direct light",
+          "airflow",
+          "root issue",
+          "watering imbalance",
+          "combined heat and vent"
+        ],
+        "twistPurpose": "Provides two interacting environmental clues; user can propose a simple test.",
+        "difficultyRationale": "More knowledge-adjacent, but everyday reasoning is sufficient; avoid presenting horticultural advice as certain.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-25-the-shelf-that-explains-itself",
+      "sequence": 25,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Shelf That Explains Itself",
+      "hook": "Design a system nobody has to read.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 2,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "community swap shelf",
+        "no written rules",
+        "no staff monitor",
+        "many item sizes"
+      ],
+      "prompt": {
+        "setup": "A community swap shelf quickly becomes a heap. People mean well, but nobody knows where things belong.",
+        "question": "Create three self-explanatory organizing systems."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Use shape, position, containers, sequence, or visible examples instead of paragraphs.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the empty shelf itself show where items go?"
+        },
+        {
+          "id": "n2",
+          "text": "What physical action could make sorting automatic?"
+        },
+        {
+          "id": "n3",
+          "text": "How might the system handle an item that fits no category?"
+        }
+      ],
+      "choicePrompt": "Which system would work best?",
+      "reasonOptions": [
+        {
+          "id": "clear",
+          "label": "Clearest"
+        },
+        {
+          "id": "robust",
+          "label": "Most robust"
+        },
+        {
+          "id": "cheap",
+          "label": "Easiest to build"
+        },
+        {
+          "id": "flex",
+          "label": "Most flexible"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The shelf is used by children, adults, and people who do not share one language."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final organizing system.",
+      "reflection": {
+        "prompt": "What made the system understandable without words?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You converged on behaviour the environment could invite."
+      },
+      "editorial": {
+        "targetMove": "Generate affordance-based systems and evaluate accessibility.",
+        "plausibleRoutes": [
+          "silhouette or example zones",
+          "size-based openings",
+          "one-in-one-out flow",
+          "modular bins",
+          "overflow lane"
+        ],
+        "twistPurpose": "Elevates visual and physical clarity over text labels.",
+        "difficultyRationale": "Moderate abstraction and multiple stakeholders; still concrete enough to imagine.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-26-sold-out-half-empty",
+      "sequence": 26,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Sold Out, Half Empty",
+      "hook": "A full registration list is not a full room.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 115,
+      "constraints": [
+        "free event",
+        "registration filled weeks ago",
+        "room half empty"
+      ],
+      "prompt": {
+        "setup": "A free public event reaches capacity online, yet only half the registered people attend.",
+        "question": "Name three different explanations for the gap."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider incentives, timing, reminders, alternatives, and what registration means to people.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What changes when a reservation costs nothing?"
+        },
+        {
+          "id": "n2",
+          "text": "Could people be using registration as a placeholder?"
+        },
+        {
+          "id": "n3",
+          "text": "What happens between signing up and attending?"
+        }
+      ],
+      "choicePrompt": "Which explanation would you act on first?",
+      "reasonOptions": [
+        {
+          "id": "likely",
+          "label": "Most likely"
+        },
+        {
+          "id": "action",
+          "label": "Most actionable"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to test"
+        },
+        {
+          "id": "impact",
+          "label": "Biggest impact"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "There was no reminder, cancellation took several steps, and many people registered more than a month earlier."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the explanation you would use to design the next event.",
+      "reflection": {
+        "prompt": "Did the best explanation suggest a different intervention?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You connected behaviour to the design of commitment."
+      },
+      "editorial": {
+        "targetMove": "Generate behavioural and operational hypotheses, then select for actionable leverage.",
+        "plausibleRoutes": [
+          "forgetting",
+          "costless reservation",
+          "hard cancellation",
+          "changed plans",
+          "misleading event description"
+        ],
+        "twistPurpose": "Makes a cluster of friction and commitment explanations more plausible.",
+        "difficultyRationale": "Adds the distinction between what is likely and what is useful to act on.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-27-the-elevator-nobody-takes",
+      "sequence": 27,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Elevator Nobody Takes",
+      "hook": "People can avoid a system that technically works.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 110,
+      "constraints": [
+        "new elevator",
+        "stairs remain popular",
+        "some people carry bags"
+      ],
+      "prompt": {
+        "setup": "A new elevator works reliably, yet most people still use the stairs—even when carrying things.",
+        "question": "Offer three explanations that do not assume people are irrational."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider feedback, waiting, habit, visibility, trust, and destination layout.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "How does a person know their button press worked?"
+        },
+        {
+          "id": "n2",
+          "text": "What does the first ten seconds feel like?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the stairs simply be easier to understand?"
+        }
+      ],
+      "choicePrompt": "Which explanation would you inspect first?",
+      "reasonOptions": [
+        {
+          "id": "likely",
+          "label": "Most likely"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to test"
+        },
+        {
+          "id": "design",
+          "label": "Most fixable"
+        },
+        {
+          "id": "habit",
+          "label": "Best explains habit"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The call button gives no visible feedback, and the doors often take twelve silent seconds to open."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your best explanation and one small design change.",
+      "reflection": {
+        "prompt": "What looked like preference but may actually be uncertainty?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You explained behaviour through experience, not blame."
+      },
+      "editorial": {
+        "targetMove": "Generate human-system interaction hypotheses and converge on feedback design.",
+        "plausibleRoutes": [
+          "uncertain button",
+          "perceived wait",
+          "habit",
+          "poor signage",
+          "stairs more direct",
+          "trust"
+        ],
+        "twistPurpose": "Makes missing feedback a strong but not exclusive explanation.",
+        "difficultyRationale": "Combines diagnosis with a small improvement step.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-28-the-newsletter-everyone-opens",
+      "sequence": 28,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Newsletter Everyone Opens",
+      "hook": "Attention at the start is not action at the end.",
+      "domain": "explanation",
+      "pattern": "explain",
+      "difficulty": 2,
+      "estimatedSeconds": 110,
+      "constraints": [
+        "high open rate",
+        "few clicks or replies",
+        "same audience each week"
+      ],
+      "prompt": {
+        "setup": "A weekly community newsletter is opened by many recipients, but almost nobody clicks, replies, or attends the activities inside it.",
+        "question": "Map three different explanations."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider intent, reading context, structure, trust, effort, and the action being requested.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could opening be a habit rather than interest?"
+        },
+        {
+          "id": "n2",
+          "text": "What does the message ask a person to do next?"
+        },
+        {
+          "id": "n3",
+          "text": "Where might the useful part appear on a small screen?"
+        }
+      ],
+      "choicePrompt": "Which explanation would you test first?",
+      "reasonOptions": [
+        {
+          "id": "likely",
+          "label": "Most likely"
+        },
+        {
+          "id": "action",
+          "label": "Most actionable"
+        },
+        {
+          "id": "test",
+          "label": "Easiest to test"
+        },
+        {
+          "id": "hidden",
+          "label": "Most overlooked"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Most opens happen on phones. The main action appears after a long introduction and requires visiting a separate page."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write your best explanation and one change to test.",
+      "reflection": {
+        "prompt": "Did you distinguish attention from intention?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You narrowed the problem to the point where action breaks down."
+      },
+      "editorial": {
+        "targetMove": "Generate communication-funnel explanations and choose a testable intervention.",
+        "plausibleRoutes": [
+          "habitual open",
+          "mobile structure",
+          "weak relevance",
+          "unclear action",
+          "extra step",
+          "timing"
+        ],
+        "twistPurpose": "Points toward mobile hierarchy and action friction without claiming certainty.",
+        "difficultyRationale": "More abstract than physical clues, suitable at the end of the explanation set.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-29-library-x-dinner-party",
+      "sequence": 29,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Library × Dinner Party",
+      "hook": "Borrow structure from two worlds at once.",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 125,
+      "constraints": [
+        "awkward networking event",
+        "people know few others",
+        "no formal presentations"
+      ],
+      "prompt": {
+        "setup": "A networking event feels stiff and random. Use a library and a dinner party as inspiration for improving it.",
+        "question": "Borrow three different connections and turn each into an event idea."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "A connection should explain what is borrowed: browsing, hosting, sections, shared topics, pacing, or something else.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What does a library help people find without forcing them?"
+        },
+        {
+          "id": "n2",
+          "text": "What does a good host do before guests must talk?"
+        },
+        {
+          "id": "n3",
+          "text": "Could people move between topics the way they browse shelves or courses?"
+        }
+      ],
+      "choicePrompt": "Which borrowed idea would you build?",
+      "reasonOptions": [
+        {
+          "id": "talk",
+          "label": "Best conversations"
+        },
+        {
+          "id": "comfort",
+          "label": "Most comfortable"
+        },
+        {
+          "id": "novel",
+          "label": "Most original"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest to run"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Most attendees can stay for only twenty minutes."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the event idea you would use now.",
+      "reflection": {
+        "prompt": "Which borrowed principle survived the time limit?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You turned a distant connection into a usable structure."
+      },
+      "editorial": {
+        "targetMove": "Create analogies, apply them, and converge under a time constraint.",
+        "plausibleRoutes": [
+          "topic shelves",
+          "hosted tables",
+          "browsing cards",
+          "quiet and active zones",
+          "course-like sequence"
+        ],
+        "twistPurpose": "Rewards immediately legible, modular structures rather than long activities.",
+        "difficultyRationale": "Connection task is more cognitively demanding and begins the advanced set.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-30-same-theme-different-night",
+      "sequence": 30,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Same Theme, Different Night",
+      "hook": "Differentiate the experience, not the label.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 3,
+      "estimatedSeconds": 125,
+      "constraints": [
+        "two local groups",
+        "same event theme",
+        "same week",
+        "same room and budget"
+      ],
+      "prompt": {
+        "setup": "Two local groups accidentally announce events with the same 'mystery night' theme in the same week. You cannot change your theme, room, or budget.",
+        "question": "Sketch three ways to make your event meaningfully distinct."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Change participation, pacing, point of view, or what people leave with—not just the poster.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could guests shape the mystery?"
+        },
+        {
+          "id": "n2",
+          "text": "Could the event begin at the ending?"
+        },
+        {
+          "id": "n3",
+          "text": "What experience can happen before or after the central activity?"
+        }
+      ],
+      "choicePrompt": "Which direction would make the event worth choosing?",
+      "reasonOptions": [
+        {
+          "id": "distinct",
+          "label": "Most distinct"
+        },
+        {
+          "id": "fun",
+          "label": "Most fun"
+        },
+        {
+          "id": "feasible",
+          "label": "Most feasible"
+        },
+        {
+          "id": "share",
+          "label": "Most talk-worthy"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Both groups have also booked the same guest speaker."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final event concept.",
+      "reflection": {
+        "prompt": "What did you differentiate when the obvious assets became identical?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You found identity in structure rather than surface features."
+      },
+      "editorial": {
+        "targetMove": "Generate strategic differentiation and reopen after a major similarity is revealed.",
+        "plausibleRoutes": [
+          "audience-created case",
+          "reverse chronology",
+          "team roles",
+          "artifact to take away",
+          "speaker used in a different format"
+        ],
+        "twistPurpose": "Removes another differentiator and rewards experience design.",
+        "difficultyRationale": "Advanced because the user must escape theme-level ideas.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-31-garden-x-inbox",
+      "sequence": 31,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Garden × Inbox",
+      "hook": "What can a garden teach an inbox?",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "crowded inbox",
+        "no filters or new tools",
+        "5 minutes twice a day"
+      ],
+      "prompt": {
+        "setup": "Use principles from gardening to rethink how someone handles a crowded email inbox.",
+        "question": "Create three different garden-to-inbox connections and the practice each suggests."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Name the principle, then apply it. Avoid decorative metaphors with no behavioural change.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Gardens involve seasons, pruning, beds, compost, paths, and different care frequencies."
+        },
+        {
+          "id": "n2",
+          "text": "What should be cultivated, contained, removed, or left alone?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the inbox have a rhythm instead of a goal of permanent emptiness?"
+        }
+      ],
+      "choicePrompt": "Which practice would help most?",
+      "reasonOptions": [
+        {
+          "id": "realistic",
+          "label": "Most realistic"
+        },
+        {
+          "id": "relief",
+          "label": "Most relieving"
+        },
+        {
+          "id": "impact",
+          "label": "Biggest impact"
+        },
+        {
+          "id": "repeat",
+          "label": "Most repeatable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The person can spend only five minutes on email at the start and end of the day."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final garden-inspired routine.",
+      "reflection": {
+        "prompt": "Did the analogy change the goal, the categories, or the rhythm?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You used analogy to create a concrete practice."
+      },
+      "editorial": {
+        "targetMove": "Generate functional analogies and test them against a severe time budget.",
+        "plausibleRoutes": [
+          "pruning",
+          "beds or zones",
+          "seasonal review",
+          "compost/archive",
+          "watering rhythm",
+          "weeds as recurring sources"
+        ],
+        "twistPurpose": "Forces the metaphor to become a tiny routine rather than a full organization project.",
+        "difficultyRationale": "Abstract but grounded by a familiar digital problem and strict time limit.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-32-the-overnight-rule",
+      "sequence": 32,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Overnight Rule",
+      "hook": "Make a place useful without leaving a trace.",
+      "domain": "design",
+      "pattern": "make",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "empty lobby",
+        "nothing may remain overnight",
+        "no power outlets"
+      ],
+      "prompt": {
+        "setup": "A building lobby is empty for much of the day. You may create a useful temporary activity there, but nothing can be left overnight.",
+        "question": "Invent three different uses."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Think in portable kits, scheduled moments, human routines, or the architecture already present.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the activity fit in one person's bag?"
+        },
+        {
+          "id": "n2",
+          "text": "Could the space become useful at a specific time rather than all day?"
+        },
+        {
+          "id": "n3",
+          "text": "What can a floor, wall, window, or stair already do?"
+        }
+      ],
+      "choicePrompt": "Which use would have the most value?",
+      "reasonOptions": [
+        {
+          "id": "useful",
+          "label": "Most useful"
+        },
+        {
+          "id": "easy",
+          "label": "Easiest to run"
+        },
+        {
+          "id": "delight",
+          "label": "Most delightful"
+        },
+        {
+          "id": "repeat",
+          "label": "Most repeatable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The building is used by both strangers passing through and regulars who see one another daily."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final temporary use.",
+      "reflection": {
+        "prompt": "Did you design for strangers, regulars, or both?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You designed a service rather than filling a space with objects."
+      },
+      "editorial": {
+        "targetMove": "Generate temporary spatial programs and converge across two user relationships.",
+        "plausibleRoutes": [
+          "portable prompt station",
+          "scheduled help exchange",
+          "brief movement ritual",
+          "temporary exhibition carried away",
+          "shared pause"
+        ],
+        "twistPurpose": "Adds mixed familiarity and makes participation design important.",
+        "difficultyRationale": "High abstraction but concrete physical constraints.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-33-bus-stop-x-study-group",
+      "sequence": 33,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Bus Stop × Study Group",
+      "hook": "Design for people who arrive at different times.",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "study group",
+        "people arrive and leave at different times",
+        "no designated leader"
+      ],
+      "prompt": {
+        "setup": "Borrow ideas from a bus stop to improve a study group with uneven attendance.",
+        "question": "Borrow three distinct connections and turn each into a group practice."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider schedules, visible routes, waiting, shared destinations, handoffs, or signs of what comes next.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "How does a newcomer know where the group is going?"
+        },
+        {
+          "id": "n2",
+          "text": "What can continue even when one person leaves?"
+        },
+        {
+          "id": "n3",
+          "text": "Could there be clear 'arrivals' and 'departures' inside the session?"
+        }
+      ],
+      "choicePrompt": "Which practice would you test?",
+      "reasonOptions": [
+        {
+          "id": "join",
+          "label": "Easiest to join"
+        },
+        {
+          "id": "continue",
+          "label": "Best continuity"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "learn",
+          "label": "Best for learning"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The group refuses to appoint a permanent leader."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final group practice.",
+      "reflection": {
+        "prompt": "What did you decentralize?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You borrowed a public system to coordinate a small group."
+      },
+      "editorial": {
+        "targetMove": "Generate coordination analogies and converge on leaderless continuity.",
+        "plausibleRoutes": [
+          "route board",
+          "next-stop agenda",
+          "visible current topic",
+          "handoff token",
+          "timed loops",
+          "request-stop questions"
+        ],
+        "twistPurpose": "Makes self-explanatory and rotating structures preferable.",
+        "difficultyRationale": "Advanced analogy plus governance constraint, but still playful.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-34-a-tradition-without-a-time",
+      "sequence": 34,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "A Tradition Without a Time",
+      "hook": "Preserve the meaning when the schedule disappears.",
+      "domain": "social",
+      "pattern": "reframe",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "small group",
+        "old ritual no longer fits schedules",
+        "preserve what mattered"
+      ],
+      "prompt": {
+        "setup": "A small group had a weekly tradition they loved, but nobody can now be free at the same time.",
+        "question": "Shape three replacements that preserve the tradition's meaning without copying its schedule."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "First infer what the ritual provided: anticipation, shared attention, continuity, play, or care.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the ritual travel from person to person?"
+        },
+        {
+          "id": "n2",
+          "text": "Could it accumulate asynchronously?"
+        },
+        {
+          "id": "n3",
+          "text": "Could a monthly moment be fed by tiny weekly contributions?"
+        }
+      ],
+      "choicePrompt": "Which replacement preserves the heart of it?",
+      "reasonOptions": [
+        {
+          "id": "meaning",
+          "label": "Preserves the meaning"
+        },
+        {
+          "id": "easy",
+          "label": "Easiest to sustain"
+        },
+        {
+          "id": "connect",
+          "label": "Best connection"
+        },
+        {
+          "id": "joy",
+          "label": "Most joyful"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "One member now lives in a timezone that rarely overlaps with the others."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final replacement tradition.",
+      "reflection": {
+        "prompt": "What was the true function of the original ritual?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You separated the meaning of a tradition from its old format."
+      },
+      "editorial": {
+        "targetMove": "Reframe from surface activity to underlying function, then design asynchronously.",
+        "plausibleRoutes": [
+          "travelling object or prompt",
+          "asynchronous chain",
+          "shared collection",
+          "monthly synthesis",
+          "paired rotation"
+        ],
+        "twistPurpose": "Makes synchronous substitutes weak and foregrounds continuity across time.",
+        "difficultyRationale": "Advanced functional reframing with emotional relevance but low sensitivity.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-35-museum-x-neighbourhood-walk",
+      "sequence": 35,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Museum × Neighbourhood Walk",
+      "hook": "Curate a place people think they already know.",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 125,
+      "constraints": [
+        "30 minutes",
+        "ordinary neighbourhood",
+        "no entry fees"
+      ],
+      "prompt": {
+        "setup": "Create a thirty-minute activity that combines the logic of a museum with a neighbourhood walk.",
+        "question": "Curate three different versions."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Think about curation, labels, themes, sequence, evidence, or changing what counts as an exhibit.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What deserves a label but never gets one?"
+        },
+        {
+          "id": "n2",
+          "text": "Could each person curate a different theme?"
+        },
+        {
+          "id": "n3",
+          "text": "How could the route create a beginning, middle, and final reveal?"
+        }
+      ],
+      "choicePrompt": "Which version would you try?",
+      "reasonOptions": [
+        {
+          "id": "notice",
+          "label": "Makes people notice most"
+        },
+        {
+          "id": "fun",
+          "label": "Most fun"
+        },
+        {
+          "id": "story",
+          "label": "Best story"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Nobody can use a phone or take photos, and the route must work for someone using a mobility aid."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final walk format.",
+      "reflection": {
+        "prompt": "What changed when documentation and route flexibility were constrained?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You made a familiar place legible through curation."
+      },
+      "editorial": {
+        "targetMove": "Generate experiential analogies and adapt for accessibility and no-device participation.",
+        "plausibleRoutes": [
+          "spoken labels",
+          "memory collection",
+          "single-block curation",
+          "sound or texture exhibits",
+          "stationary observation route"
+        ],
+        "twistPurpose": "Prevents camera scavenger hunts and demands inclusive route design.",
+        "difficultyRationale": "Multi-constraint advanced task; content reviewers should test accessibility wording carefully.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-36-the-mess-that-isnt-mess",
+      "sequence": 36,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Mess That Isn't Mess",
+      "hook": "Sometimes the visible problem has a different cause.",
+      "domain": "design",
+      "pattern": "reframe",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "communal kitchen",
+        "surfaces look cluttered",
+        "people already wipe and clean"
+      ],
+      "prompt": {
+        "setup": "A communal kitchen always looks messy. Assume people are willing to help and already clean up spills.",
+        "question": "Try three different solutions before deciding what the problem really is."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider ownership, categories, storage visibility, timing, and ambiguous objects.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What items have no obvious home?"
+        },
+        {
+          "id": "n2",
+          "text": "Could people be cleaning correctly but sorting differently?"
+        },
+        {
+          "id": "n3",
+          "text": "What information is missing at the moment an object is put down?"
+        }
+      ],
+      "choicePrompt": "Which solution would you try first?",
+      "reasonOptions": [
+        {
+          "id": "cause",
+          "label": "Best matches the likely cause"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "durable",
+          "label": "Most durable"
+        },
+        {
+          "id": "fair",
+          "label": "Fairest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "A closer look shows that most clutter is clean, reusable items. People cannot tell what belongs to whom or where shared items live."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final solution.",
+      "reflection": {
+        "prompt": "How did the definition of 'mess' change?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You reopened the problem before optimizing the wrong solution."
+      },
+      "editorial": {
+        "targetMove": "Generate interventions, then reframe from cleanliness to ownership and location ambiguity.",
+        "plausibleRoutes": [
+          "personal landing zones",
+          "shared-item silhouettes",
+          "temporary undecided tray",
+          "category boundaries",
+          "return cue"
+        ],
+        "twistPurpose": "Invalidates cleaning reminders and rewards a clearer problem representation.",
+        "difficultyRationale": "Advanced because the twist changes the problem rather than merely adding a constraint.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-37-restaurant-x-team-handoff",
+      "sequence": 37,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Restaurant × Team Handoff",
+      "hook": "Serve the next person what they need, when they need it.",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "work handoff",
+        "3 minutes",
+        "no new meeting or app"
+      ],
+      "prompt": {
+        "setup": "Borrow practices from a well-run restaurant to improve a rushed handoff between two people or shifts.",
+        "question": "Borrow three different connections and the handoff method each suggests."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Consider mise en place, specials, tickets, station reset, pacing, or what is said aloud.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What must be ready before the next person begins?"
+        },
+        {
+          "id": "n2",
+          "text": "What is the equivalent of today's special or unavailable item?"
+        },
+        {
+          "id": "n3",
+          "text": "Could the handoff separate urgent, active, and merely useful information?"
+        }
+      ],
+      "choicePrompt": "Which method would you adopt?",
+      "reasonOptions": [
+        {
+          "id": "clear",
+          "label": "Clearest"
+        },
+        {
+          "id": "fast",
+          "label": "Fastest"
+        },
+        {
+          "id": "reliable",
+          "label": "Most reliable"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The handoff must fit into three minutes and cannot create another document to maintain."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final handoff ritual.",
+      "reflection": {
+        "prompt": "Which restaurant principle became essential?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You translated a working system instead of copying its surface."
+      },
+      "editorial": {
+        "targetMove": "Generate process analogies and compress them into a lightweight ritual.",
+        "plausibleRoutes": [
+          "station reset",
+          "verbal specials",
+          "ticket queue",
+          "mise en place",
+          "red-flag callout",
+          "closing checklist embodied in setup"
+        ],
+        "twistPurpose": "Rules out lengthy documentation and emphasizes preparation or prioritization.",
+        "difficultyRationale": "Advanced but highly applicable; keep examples cross-industry.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-38-the-decoy-constraint",
+      "sequence": 38,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Decoy Constraint",
+      "hook": "Not every new fact deserves a new plan.",
+      "domain": "metacognition",
+      "pattern": "hold",
+      "difficulty": 3,
+      "estimatedSeconds": 105,
+      "constraints": [
+        "45-minute activity",
+        "inside a community centre",
+        "six people",
+        "room already confirmed"
+      ],
+      "prompt": {
+        "setup": "You are planning a short welcome activity for six people inside a community centre. It should be easy to join and require no special materials.",
+        "question": "Invent three different activity formats."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Make all three work fully indoors and inside the confirmed room.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could people contribute without speaking first?"
+        },
+        {
+          "id": "n2",
+          "text": "Could the activity reveal something small about the group?"
+        },
+        {
+          "id": "n3",
+          "text": "Could it work if someone arrives ten minutes late?"
+        }
+      ],
+      "choicePrompt": "Which format best fits?",
+      "reasonOptions": [
+        {
+          "id": "join",
+          "label": "Easiest to join"
+        },
+        {
+          "id": "warm",
+          "label": "Warmest"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "flex",
+          "label": "Most flexible"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Heavy rain begins outside just before the activity."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Keep or change your plan, then write the final format.",
+      "reflection": {
+        "prompt": "Did the new information actually affect your criteria?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You noticed that adaptation can mean holding a good choice."
+      },
+      "editorial": {
+        "targetMove": "Practise resisting irrelevant novelty and justify a good hold.",
+        "plausibleRoutes": [
+          "paired prompt",
+          "silent contribution wall using available paper",
+          "small rotating task",
+          "object-free introduction",
+          "late-join structure"
+        ],
+        "twistPurpose": "The twist should be irrelevant because the brief is explicitly indoors; the intended insight is not to overreact.",
+        "difficultyRationale": "A metacognitive exception level; completion copy must never say keeping is universally correct if the user's idea violated the indoor constraint.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-39-weatherproof-plans",
+      "sequence": 39,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Weatherproof Plans",
+      "hook": "Plan with probabilities, not promises.",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "friend group",
+        "plans often collapse",
+        "no scheduling app"
+      ],
+      "prompt": {
+        "setup": "Use the idea of a weather forecast to redesign how a friend group makes plans that often fall apart.",
+        "question": "Design three different forecast-inspired systems."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Translate a real feature—confidence, ranges, updates, thresholds, or local variation—into behaviour.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could plans have confidence levels rather than yes/no replies?"
+        },
+        {
+          "id": "n2",
+          "text": "What would trigger an update?"
+        },
+        {
+          "id": "n3",
+          "text": "Could there be a default plan for each 'condition'?"
+        }
+      ],
+      "choicePrompt": "Which system would the group actually use?",
+      "reasonOptions": [
+        {
+          "id": "easy",
+          "label": "Easiest to use"
+        },
+        {
+          "id": "honest",
+          "label": "Most honest"
+        },
+        {
+          "id": "stable",
+          "label": "Most resilient"
+        },
+        {
+          "id": "light",
+          "label": "Least bureaucratic"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Nobody wants to download or maintain a scheduling app."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final lightweight planning system.",
+      "reflection": {
+        "prompt": "Did the analogy change how certainty was expressed?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You used uncertainty as information instead of treating it as failure."
+      },
+      "editorial": {
+        "targetMove": "Generate uncertainty-management analogies and converge on low-friction coordination.",
+        "plausibleRoutes": [
+          "confidence percentage",
+          "go/no-go threshold",
+          "plan A/B conditions",
+          "update window",
+          "local forecast by person"
+        ],
+        "twistPurpose": "Forces the system into ordinary messages or simple conventions.",
+        "difficultyRationale": "Conceptually rich; suitable late in the progression.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-40-two-half-good-ideas",
+      "sequence": 40,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Two Half-Good Ideas",
+      "hook": "Combine strengths instead of choosing a loser.",
+      "domain": "design",
+      "pattern": "combine",
+      "difficulty": 3,
+      "estimatedSeconds": 125,
+      "constraints": [
+        "community notice system",
+        "volunteers update once weekly",
+        "mixed digital access"
+      ],
+      "prompt": {
+        "setup": "A community needs a better way to share local events. A digital calendar is easy to search but often ignored; a physical board is noticed but quickly becomes outdated.",
+        "question": "Find three ways forward: hybrids, redesigns, or alternatives."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Do not assume you must select one existing system unchanged.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could one channel point to the freshest part of the other?"
+        },
+        {
+          "id": "n2",
+          "text": "Could updates happen on a predictable rhythm rather than continuously?"
+        },
+        {
+          "id": "n3",
+          "text": "What information needs to be current, and what can stay stable?"
+        }
+      ],
+      "choicePrompt": "Which solution uses the strongest trade-off?",
+      "reasonOptions": [
+        {
+          "id": "reach",
+          "label": "Best reach"
+        },
+        {
+          "id": "fresh",
+          "label": "Stays freshest"
+        },
+        {
+          "id": "effort",
+          "label": "Lowest maintenance"
+        },
+        {
+          "id": "clear",
+          "label": "Clearest"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "Volunteers can update the system only once each week, and some residents do not use smartphones."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final notice system.",
+      "reflection": {
+        "prompt": "What did you combine, simplify, or abandon?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You used convergence to synthesize rather than merely eliminate."
+      },
+      "editorial": {
+        "targetMove": "Generate hybrids and alternatives, then optimize for maintenance and inclusion.",
+        "plausibleRoutes": [
+          "weekly physical digest plus stable short link",
+          "date-coded sections",
+          "rotating highlights",
+          "phone-accessible hotline",
+          "distributed update points"
+        ],
+        "twistPurpose": "Makes continuous digital updating impossible and preserves the need for analogue access.",
+        "difficultyRationale": "Capstone synthesis task with explicit trade-offs.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-41-recipe-for-a-decision",
+      "sequence": 41,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "Recipe for a Decision",
+      "hook": "A group choice can have ingredients and a method.",
+      "domain": "connection",
+      "pattern": "connect",
+      "difficulty": 3,
+      "estimatedSeconds": 120,
+      "constraints": [
+        "weekend activity",
+        "group is stuck",
+        "no voting"
+      ],
+      "prompt": {
+        "setup": "Borrow the structure of a recipe to create a better way for a group to choose a weekend activity.",
+        "question": "Build three different recipe-to-decision methods."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Use ingredients, substitutions, sequence, tasting, portions, or preparation—not food-themed names alone.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "What are the non-negotiable ingredients?"
+        },
+        {
+          "id": "n2",
+          "text": "Could people offer one ingredient rather than one complete plan?"
+        },
+        {
+          "id": "n3",
+          "text": "What is the equivalent of tasting before serving?"
+        }
+      ],
+      "choicePrompt": "Which method would produce a real decision?",
+      "reasonOptions": [
+        {
+          "id": "fair",
+          "label": "Fairest"
+        },
+        {
+          "id": "fast",
+          "label": "Fastest"
+        },
+        {
+          "id": "creative",
+          "label": "Most creative"
+        },
+        {
+          "id": "usable",
+          "label": "Most usable"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The group cannot vote, and one person has a hard accessibility constraint that every option must satisfy."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final decision recipe.",
+      "reflection": {
+        "prompt": "How did the hard constraint enter the method?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You combined contributions without averaging away what mattered."
+      },
+      "editorial": {
+        "targetMove": "Generate procedural analogies and integrate a non-negotiable criterion.",
+        "plausibleRoutes": [
+          "ingredient pooling",
+          "substitution rule",
+          "course sequence",
+          "small trial",
+          "constraint-first recipe"
+        ],
+        "twistPurpose": "Prevents majority preference from overriding access and encourages synthesis.",
+        "difficultyRationale": "Advanced ethical/practical trade-off; wording should not imply accessibility is optional.",
+        "contentRisks": []
+      }
+    },
+    {
+      "id": "s01-42-the-last-day-in-town",
+      "sequence": 42,
+      "seasonId": "season-01-first-moves",
+      "status": "launch",
+      "onboarding": false,
+      "title": "The Last Day in Town",
+      "hook": "One farewell can hold a group moment and a quiet one.",
+      "domain": "social",
+      "pattern": "combine",
+      "difficulty": 3,
+      "estimatedSeconds": 135,
+      "constraints": [
+        "friend leaving the city",
+        "four people",
+        "no one can host",
+        "small budget",
+        "availability overlaps imperfectly"
+      ],
+      "prompt": {
+        "setup": "A friend is leaving the city. Four people want to mark it, but nobody can host and their free times overlap only partly.",
+        "question": "Sketch three genuinely different farewell plans."
+      },
+      "ideaCount": 3,
+      "maxCharactersPerIdea": 80,
+      "ideaPlaceholder": "A short phrase is enough",
+      "ideaGuidance": "Use sequence, place, handoffs, objects, or asynchronous contributions—not just three venues.",
+      "nudges": [
+        {
+          "id": "n1",
+          "text": "Could the farewell unfold in chapters?"
+        },
+        {
+          "id": "n2",
+          "text": "Could something travel between people?"
+        },
+        {
+          "id": "n3",
+          "text": "What would remain meaningful even if the whole group is together briefly?"
+        }
+      ],
+      "choicePrompt": "Which plan best balances meaning and reality?",
+      "reasonOptions": [
+        {
+          "id": "meaning",
+          "label": "Most meaningful"
+        },
+        {
+          "id": "include",
+          "label": "Most inclusive"
+        },
+        {
+          "id": "simple",
+          "label": "Simplest"
+        },
+        {
+          "id": "memory",
+          "label": "Best memory"
+        }
+      ],
+      "twist": {
+        "eyebrow": "New information",
+        "text": "The friend says the thing they want most is one calm, unhurried conversation—but the group still wants a shared moment."
+      },
+      "adaptationPrompt": "What now?",
+      "adaptationOptions": [
+        {
+          "id": "keep",
+          "label": "Keep it",
+          "helper": "The original choice still fits."
+        },
+        {
+          "id": "change",
+          "label": "Change it",
+          "helper": "Another idea now fits better."
+        },
+        {
+          "id": "combine",
+          "label": "Combine two",
+          "helper": "Use the strongest parts of two ideas."
+        },
+        {
+          "id": "new",
+          "label": "Find a new idea",
+          "helper": "The twist exposed a gap."
+        }
+      ],
+      "finalPrompt": "Write the final farewell plan.",
+      "reflection": {
+        "prompt": "What did you preserve for the individual, and what did you preserve for the group?",
+        "options": [
+          {
+            "id": "goal",
+            "label": "The goal changed"
+          },
+          {
+            "id": "constraint",
+            "label": "A constraint mattered more"
+          },
+          {
+            "id": "person",
+            "label": "I understood the person better"
+          },
+          {
+            "id": "evidence",
+            "label": "New evidence shifted me"
+          },
+          {
+            "id": "combination",
+            "label": "Two ideas worked better together"
+          },
+          {
+            "id": "hold",
+            "label": "My first choice still held up"
+          }
+        ]
+      },
+      "completion": {
+        "headline": "Idea complete",
+        "line": "You opened, chose, and recombined around what mattered most."
+      },
+      "editorial": {
+        "targetMove": "Integrate divergent options, personal preference, group inclusion, and sequence into a final synthesis.",
+        "plausibleRoutes": [
+          "brief group opening plus one-to-one walk",
+          "travelling farewell object",
+          "asynchronous contributions plus calm meeting",
+          "staggered route",
+          "small shared ritual with protected conversation"
+        ],
+        "twistPurpose": "Requires a combination or carefully sequenced plan rather than simple substitution.",
+        "difficultyRationale": "Final capstone combines the full interaction grammar without specialist knowledge.",
+        "contentRisks": []
+      }
+    }
+  ]
+}

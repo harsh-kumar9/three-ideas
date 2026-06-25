@@ -1,0 +1,374 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/three/challenge-library.schema.json",
+  "title": "THREE challenge library",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "product",
+    "season",
+    "challenges"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "product": {
+      "const": "THREE"
+    },
+    "season": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "challengeCount",
+        "recommendedCadence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "challengeCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "recommendedCadence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "challenges": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/challenge"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "idLabel": {
+      "type": "object",
+      "required": [
+        "id",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "helper": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "challenge": {
+      "type": "object",
+      "required": [
+        "id",
+        "sequence",
+        "seasonId",
+        "status",
+        "onboarding",
+        "title",
+        "hook",
+        "domain",
+        "pattern",
+        "difficulty",
+        "estimatedSeconds",
+        "constraints",
+        "prompt",
+        "ideaCount",
+        "maxCharactersPerIdea",
+        "ideaPlaceholder",
+        "ideaGuidance",
+        "nudges",
+        "choicePrompt",
+        "reasonOptions",
+        "twist",
+        "adaptationPrompt",
+        "adaptationOptions",
+        "finalPrompt",
+        "reflection",
+        "completion",
+        "editorial"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "seasonId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "pilot",
+            "launch",
+            "retired"
+          ]
+        },
+        "onboarding": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 48
+        },
+        "hook": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90
+        },
+        "domain": {
+          "enum": [
+            "everyday",
+            "social",
+            "design",
+            "expression",
+            "explanation",
+            "connection",
+            "metacognition"
+          ]
+        },
+        "pattern": {
+          "enum": [
+            "make",
+            "fit",
+            "reframe",
+            "combine",
+            "choose",
+            "explain",
+            "connect",
+            "hold"
+          ]
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "estimatedSeconds": {
+          "type": "integer",
+          "minimum": 45,
+          "maximum": 180
+        },
+        "constraints": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        },
+        "prompt": {
+          "type": "object",
+          "required": [
+            "setup",
+            "question"
+          ],
+          "properties": {
+            "setup": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 320
+            },
+            "question": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 220
+            }
+          },
+          "additionalProperties": false
+        },
+        "ideaCount": {
+          "const": 3
+        },
+        "maxCharactersPerIdea": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 120
+        },
+        "ideaPlaceholder": {
+          "type": "string"
+        },
+        "ideaGuidance": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "nudges": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 180
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "choicePrompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "reasonOptions": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/idLabel"
+          }
+        },
+        "twist": {
+          "type": "object",
+          "required": [
+            "eyebrow",
+            "text"
+          ],
+          "properties": {
+            "eyebrow": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 240
+            }
+          },
+          "additionalProperties": false
+        },
+        "adaptationPrompt": {
+          "type": "string"
+        },
+        "adaptationOptions": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/idLabel"
+          }
+        },
+        "finalPrompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "reflection": {
+          "type": "object",
+          "required": [
+            "prompt",
+            "options"
+          ],
+          "properties": {
+            "prompt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "options": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 8,
+              "items": {
+                "$ref": "#/$defs/idLabel"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "completion": {
+          "type": "object",
+          "required": [
+            "headline",
+            "line"
+          ],
+          "properties": {
+            "headline": {
+              "type": "string"
+            },
+            "line": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          },
+          "additionalProperties": false
+        },
+        "editorial": {
+          "type": "object",
+          "required": [
+            "targetMove",
+            "plausibleRoutes",
+            "twistPurpose",
+            "difficultyRationale",
+            "contentRisks"
+          ],
+          "properties": {
+            "targetMove": {
+              "type": "string"
+            },
+            "plausibleRoutes": {
+              "type": "array",
+              "minItems": 3,
+              "items": {
+                "type": "string"
+              }
+            },
+            "twistPurpose": {
+              "type": "string"
+            },
+            "difficultyRationale": {
+              "type": "string"
+            },
+            "contentRisks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

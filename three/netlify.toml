@@ -1,0 +1,43 @@
+[build]
+  command = "pnpm build:web"
+  publish = "dist"
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/support"
+  to = "/support.html"
+  status = 200
+
+[[redirects]]
+  from = "/settings"
+  to = "/settings.html"
+  status = 200
+
+[[redirects]]
+  from = "/trail"
+  to = "/trail/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/play/*"
+  to = "/play/[challengeId].html"
+  status = 200
+
+[[redirects]]
+  from = "/trail/*"
+  to = "/trail/[responseId].html"
+  status = 200
+
+[[redirects]]
+  from = "/_sitemap"
+  to = "/_sitemap.html"
+  status = 200
+
+[[redirects]]
+  from = "/+not-found"
+  to = "/+not-found.html"
+  status = 200

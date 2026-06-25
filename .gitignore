@@ -1,0 +1,39 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!three/.env.example
+
+# Dependency and tool caches
+.pnpm-store/
+**/node_modules/
+**/.expo/
+**/.expo-shared/
+.codex/
+.agents/
+
+# Build, coverage, and release artifacts
+**/dist/
+**/coverage/
+**/release-evidence/
+*.ipa
+*.apk
+*.aab
+*.app
+*.xcarchive
+
+# Local handoff/planning material that should not ship as source
+/IMPLEMENTATION_PLAN.md
+/three_app_codex_handoff/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log*

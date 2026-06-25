@@ -1,0 +1,48 @@
+name: THREE CI
+
+on:
+  pull_request:
+    paths:
+      - "three/**"
+      - ".github/workflows/three-ci.yml"
+  push:
+    paths:
+      - "three/**"
+      - ".github/workflows/three-ci.yml"
+
+jobs:
+  quality:
+    name: Quality Gates
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: three
+    env:
+      EXPO_NO_TELEMETRY: "1"
+      EXPO_HOME: /tmp/expo-home
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11.7.0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: pnpm
+          cache-dependency-path: three/pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify generated assets
+        run: |
+          pnpm generate:assets
+          git diff --exit-code -- assets
+
+      - name: Run release candidate gate
+        run: pnpm release:check
